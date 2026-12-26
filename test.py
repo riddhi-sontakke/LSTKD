@@ -1,4 +1,4 @@
-"""Final evaluation of one checkpoint on the KAIST test set.
+"""Final evaluation of one checkpoint on the KAIST test dataset.
 
 Writes into the run folder <checkpoints_dir>/<name>/:
   final_test.csv                 overall + per-KAIST-set SSIM/PSNR/LPIPS (+ FID overall)
